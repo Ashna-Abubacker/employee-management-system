@@ -1,0 +1,15 @@
+---------------Employee Management System-----------------
+      
+Employee Management System that allows users to register, login, and manage their employee records. Built using Python and SQLite, this project demonstrates user authentication, CRUD operations, and  database handling.
+
+
+--------Features--------
+
+1.User Registration & Login (with basic authentication)
+2.Add new employees
+3.List all employees (per user)
+4.Update employee details
+5.Delete employees
+6.Search employees by name or department
+7.SQLite database storage
+
